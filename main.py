@@ -15,10 +15,11 @@ url = f"https://api.weatherapi.com/v1/current.json?key=b0fa35e650784f1da38133714
 
 
 r = requests.get(url)
-# print(r.text)
-# print(type(r.text))
+
+print(r.text)
+print(type(r.text))
 wdic = json.loads(r.text)
-# print(wdic["current"]["temp_c"])
+print(wdic["current"]["temp_c"])
 
 W = wdic["current"]["temp_c"]
 print(W)
